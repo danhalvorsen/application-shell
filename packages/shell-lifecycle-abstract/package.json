@@ -1,0 +1,25 @@
+{
+  "name": "@som/shell-lifecycle-abstract",
+  "version": "0.1.0",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "dependencies": {},
+  "files": [
+    "dist/**/*.js",
+    "dist/**/*.d.ts"
+  ],
+  "publishConfig": {
+    "registry": "https://localhost:4873/"
+  },
+  "scripts": {
+    "build": "tsc -b",
+    "clean": "tsc -b --clean",
+    "prepack": "tsc -b"
+  },
+  "types": "./dist/index.d.ts"
+}

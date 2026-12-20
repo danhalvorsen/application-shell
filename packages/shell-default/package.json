@@ -1,0 +1,27 @@
+{
+  "name": "@som/shell-default",
+  "version": "0.1.0",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -b",
+    "clean": "tsc -b --clean",
+    "prepack": "tsc -b"
+  },
+  "dependencies": {
+    "@som/shell-abstract": "workspace:*"
+  },
+  "files": [
+    "dist/**/*.js",
+    "dist/**/*.d.ts"
+  ],
+  "types": "./dist/index.d.ts",
+  "publishConfig": {
+    "registry": "https://localhost:4873/"
+  }
+}

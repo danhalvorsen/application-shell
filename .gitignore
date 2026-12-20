@@ -1,0 +1,10 @@
+node_modules/
+dist/
+artifacts/
+coverage/
+*.tsbuildinfo
+*.tgz
+.npmrc
+.env
+*.patch
+repo-concat*.txt

@@ -1,0 +1,31 @@
+{
+  "name": "@som/shell-lit3",
+  "version": "0.1.0",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -b",
+    "clean": "tsc -b --clean",
+    "prepack": "tsc -b"
+  },
+  "dependencies": {
+    "@som/shell-abstract": "workspace:*",
+    "@som/shell-default": "workspace:*",
+    "@som/shell-state-abstract": "workspace:*",
+    "@som/shell-lifecycle-abstract": "workspace:*",
+    "lit": "3.3.1"
+  },
+  "files": [
+    "dist/**/*.js",
+    "dist/**/*.d.ts"
+  ],
+  "types": "./dist/index.d.ts",
+  "publishConfig": {
+    "registry": "https://localhost:4873/"
+  }
+}

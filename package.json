@@ -1,0 +1,25 @@
+{
+  "name": "som-shell-workspace",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.25.0",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "clean": "tsc -b --clean",
+    "build": "tsc -b",
+    "typecheck": "tsc -p tsconfig.tests.json",
+    "test": "pnpm build && pnpm typecheck && vitest run",
+    "test:watch": "pnpm build && vitest",
+    "check": "pnpm test",
+    "pack:all": "pnpm check && pnpm --filter \"@som/shell-*\" -r pack --pack-destination artifacts"
+  },
+  "devDependencies": {
+    "@types/node": "22.19.11",
+    "jsdom": "27.4.0",
+    "typescript": "5.9.3",
+    "vitest": "4.0.18"
+  }
+}

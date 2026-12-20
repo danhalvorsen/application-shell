@@ -1,0 +1,31 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "rootDir": "src",
+    "outDir": "dist",
+    "tsBuildInfoFile": "dist/.tsbuildinfo",
+    "lib": [
+      "ES2022",
+      "DOM",
+      "DOM.Iterable"
+    ],
+    "types": []
+  },
+  "include": [
+    "src/**/*.ts"
+  ],
+  "references": [
+    {
+      "path": "../shell-abstract"
+    },
+    {
+      "path": "../shell-default"
+    },
+    {
+      "path": "../shell-state-abstract"
+    },
+    {
+      "path": "../shell-lifecycle-abstract"
+    }
+  ]
+}

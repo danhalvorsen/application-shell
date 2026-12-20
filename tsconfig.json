@@ -1,0 +1,20 @@
+{
+  "files": [],
+  "references": [
+    {
+      "path": "./packages/shell-abstract"
+    },
+    {
+      "path": "./packages/shell-default"
+    },
+    {
+      "path": "./packages/shell-lifecycle-abstract"
+    },
+    {
+      "path": "./packages/shell-state-abstract"
+    },
+    {
+      "path": "./packages/shell-lit3"
+    }
+  ]
+}
