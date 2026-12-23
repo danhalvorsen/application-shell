@@ -1,5 +1,6 @@
 import { LitElement, css, html, type TemplateResult } from 'lit';
 import type { ILitModuleView } from './contracts.js';
+import { hasRenderableView } from './module-specifications.js';
 
 /** One host per registration. Let Lit schedule rendering and invoke controllers. */
 export class LitModuleHost extends LitElement {
@@ -8,7 +9,7 @@ export class LitModuleHost extends LitElement {
 
     configure(view: ILitModuleView): void {
         if (this.isConnected || this.#view) throw new Error('Module host is already configured.');
-        if (!view || typeof view.render !== 'function') throw new TypeError('Invalid Lit module view.');
+        hasRenderableView.require(view, () => new TypeError('Invalid Lit module view.'));
         this.#view = view;
         this.addController(view);
         this.requestUpdate();
