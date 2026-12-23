@@ -26,6 +26,9 @@
     },
     {
       "path": "../shell-lifecycle-abstract"
+    },
+    {
+      "path": "../specification-default"
     }
   ]
 }

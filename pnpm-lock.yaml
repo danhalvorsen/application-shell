@@ -33,6 +33,9 @@ importers:
 
   packages/shell-lit3:
     dependencies:
+      '@platform/specification-default':
+        specifier: workspace:*
+        version: link:../specification-default
       '@som/shell-abstract':
         specifier: workspace:*
         version: link:../shell-abstract
@@ -54,6 +57,14 @@ importers:
       '@som/shell-lifecycle-abstract':
         specifier: workspace:*
         version: link:../shell-lifecycle-abstract
+
+  packages/specification-abstract: {}
+
+  packages/specification-default:
+    dependencies:
+      '@platform/specification-abstract':
+        specifier: workspace:*
+        version: link:../specification-abstract
 
 packages:
 

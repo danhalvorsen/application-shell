@@ -18,6 +18,7 @@
     "@som/shell-default": "workspace:*",
     "@som/shell-state-abstract": "workspace:*",
     "@som/shell-lifecycle-abstract": "workspace:*",
+    "@platform/specification-default": "workspace:*",
     "lit": "3.3.1"
   },
   "files": [
