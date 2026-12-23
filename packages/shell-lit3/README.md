@@ -37,6 +37,16 @@ module hosts. `host.updateComplete` is the completion of that host's update, not
 a guarantee that all descendants have completed updates. Use explicit
 per-component tests for child rendering.
 
+## Layout
+
+The default layout remains a content-sized grid with padding and gaps. To fill
+a container with a definite height, call
+`createLitShell(context, document, { layout: 'fill-height' })`. The shell
+element exposes this mode as `layout="fill-height"`. Each module host fills
+one row the height of the container, without surrounding padding. Additional
+rows scroll within the shell; oversized module content can scroll within its
+row. The shell does not style the contents of a module's own shadow root.
+
 ## Ownership
 
 The registry owns registration snapshots, not application services. The

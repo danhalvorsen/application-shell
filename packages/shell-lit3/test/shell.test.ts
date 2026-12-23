@@ -11,6 +11,13 @@ async function updated(element: HTMLElement): Promise<void> {
 afterEach(() => document.body.replaceChildren());
 
 describe('Lit presentation', () => {
+    it('opts into fill-height per shell without changing the default layout', () => {
+        const filling = createLitShell(undefined, document, { layout: 'fill-height' });
+        const standard = createLitShell(undefined, document);
+        expect(filling.element.getAttribute('layout')).toBe('fill-height');
+        expect(standard.element.hasAttribute('layout')).toBe(false);
+    });
+
     it('uses separate module hosts and preserves unaffected mounts', async () => {
         const shell = createLitShell('context', document);
         const connected = vi.fn(), disconnected = vi.fn();

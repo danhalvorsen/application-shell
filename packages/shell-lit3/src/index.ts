@@ -42,8 +42,10 @@ export function createElementShell<TContext>(
 export function createLitShell<TContext>(
     application: TContext,
     document: Document,
+    options: { readonly layout?: 'fill-height' } = {},
 ): ILitShell<TContext> {
     const shellView = createElement(document, SHELL_TAG, ShellView);
+    if (options.layout) shellView.setAttribute('layout', options.layout);
     const ownedViews = new WeakSet<ILitModuleView>();
     const ownedElements = new WeakSet<HTMLElement>();
     const unownedElement = isNotOwned(ownedElements);

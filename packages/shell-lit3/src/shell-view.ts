@@ -9,6 +9,14 @@ export class ShellView extends LitElement {
         main { display: grid; gap: 1rem; padding: 1rem; }
         section { min-width: 0; }
         .empty { color: var(--shell-muted, #536579); margin: 0; }
+
+        :host([layout="fill-height"]) { height: 100%; min-height: 0; }
+        :host([layout="fill-height"]) main {
+            height: 100%; min-height: 0; gap: 0; padding: 0;
+            grid-auto-rows: 100%; overflow: auto;
+        }
+        :host([layout="fill-height"]) section { min-height: 0; overflow: auto; }
+        :host([layout="fill-height"]) section > * { height: 100%; min-height: 0; }
     `;
 
     #entries: readonly IMountedModule<HTMLElement>[] = [];
