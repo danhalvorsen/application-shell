@@ -1,5 +1,5 @@
 import { describe, expectTypeOf, it } from 'vitest';
-import type { IObjectHandle, IResource } from '@som/shell-lifecycle-abstract';
+import type { IObjectHandle, IResource } from '@danhalvorsen/shell-lifecycle-abstract';
 
 describe('lifecycle contracts', () => {
     it('preserves the resource and typed instance contracts', () => {

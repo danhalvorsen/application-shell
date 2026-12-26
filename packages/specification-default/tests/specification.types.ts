@@ -1,4 +1,4 @@
-import type { ISpecification, ISpecificationChain } from "@platform/specification-abstract";
+import type { ISpecification, ISpecificationChain } from "@danhalvorsen/specification-abstract";
 import { Specification } from "../src/index.js";
 
 declare const unknownValue: unknown;

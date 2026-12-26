@@ -8,11 +8,11 @@ Modules receive an explicit application context from the composition root.
 
 | Package | Responsibility | Dependencies |
 | --- | --- | --- |
-| `@som/shell-abstract` | Technology-independent shell contracts | None |
-| `@som/shell-lifecycle-abstract` | Resource and object-handle contracts | None |
-| `@som/shell-state-abstract` | State reading, subscription and store contracts | shell-lifecycle-abstract |
-| `@som/shell-default` | Registration, identity, order and transactional publication | shell-abstract |
-| `@som/shell-lit3` | Lit rendering, module lifecycle and state controller | shell-abstract, shell-default, shell-state-abstract, shell-lifecycle-abstract, Lit 3 |
+| `@danhalvorsen/shell-abstract` | Technology-independent shell contracts | None |
+| `@danhalvorsen/shell-lifecycle-abstract` | Resource and object-handle contracts | None |
+| `@danhalvorsen/shell-state-abstract` | State reading, subscription and store contracts | shell-lifecycle-abstract |
+| `@danhalvorsen/shell-default` | Registration, identity, order and transactional publication | shell-abstract |
+| `@danhalvorsen/shell-lit3` | Lit rendering, module lifecycle and state controller | shell-abstract, shell-default, shell-state-abstract, shell-lifecycle-abstract, Lit 3 |
 
 The former SOM state and lifecycle contracts are copied into this workspace
 without changes to their interfaces. The shell-owned package names match their
@@ -78,8 +78,8 @@ npm publish .\artifacts\som-shell-lit3-0.1.0.tgz --registry=$registry
 Verify package visibility from the same registry:
 
 ```powershell
-npm view @som/shell-lit3@0.1.0 --registry=$registry
-pnpm add @som/shell-lit3@0.1.0
+npm view @danhalvorsen/shell-lit3@0.1.0 --registry=$registry
+pnpm add @danhalvorsen/shell-lit3@0.1.0
 ```
 
 Run the last command from a separate consuming application. Its registry must

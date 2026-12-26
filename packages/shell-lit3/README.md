@@ -1,8 +1,8 @@
 # Reusable Lit 3 shell
 
-The dependency-free `@som/shell-abstract` package defines module, collection and shell
-contracts. `@som/shell-default` implements identity, registration order, iteration and
-transactional publication without DOM or Lit. `@som/shell-lit3` supplies the browser
+The dependency-free `@danhalvorsen/shell-abstract` package defines module, collection and shell
+contracts. `@danhalvorsen/shell-default` implements identity, registration order, iteration and
+transactional publication without DOM or Lit. `@danhalvorsen/shell-lit3` supplies the browser
 presentation.
 
 ## Authoring a module

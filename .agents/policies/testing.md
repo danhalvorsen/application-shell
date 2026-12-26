@@ -43,8 +43,8 @@ part of the contract.
 Example of a fresh typed fixture using current public contracts:
 
 ```typescript
-import type { IModule, IMountedModule } from '@som/shell-abstract';
-import { createDefaultShell } from '@som/shell-default';
+import type { IModule, IMountedModule } from '@danhalvorsen/shell-abstract';
+import { createDefaultShell } from '@danhalvorsen/shell-default';
 import { vi } from 'vitest';
 
 type Mount = { readonly label: string };

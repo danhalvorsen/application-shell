@@ -1,6 +1,6 @@
 import type { ReactiveController, ReactiveControllerHost } from 'lit';
-import type { IStateReader } from '@som/shell-state-abstract';
-import type { IResource } from '@som/shell-lifecycle-abstract';
+import type { IStateReader } from '@danhalvorsen/shell-state-abstract';
+import type { IResource } from '@danhalvorsen/shell-lifecycle-abstract';
 
 interface Connection {
     subscription?: IResource;

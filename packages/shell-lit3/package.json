@@ -1,5 +1,5 @@
 {
-  "name": "@som/shell-lit3",
+  "name": "@danhalvorsen/shell-lit3",
   "version": "0.1.0",
   "type": "module",
   "exports": {
@@ -14,11 +14,11 @@
     "prepack": "tsc -b"
   },
   "dependencies": {
-    "@som/shell-abstract": "workspace:*",
-    "@som/shell-default": "workspace:*",
-    "@som/shell-state-abstract": "workspace:*",
-    "@som/shell-lifecycle-abstract": "workspace:*",
-    "@platform/specification-default": "workspace:*",
+    "@danhalvorsen/shell-abstract": "workspace:*",
+    "@danhalvorsen/shell-default": "workspace:*",
+    "@danhalvorsen/shell-state-abstract": "workspace:*",
+    "@danhalvorsen/shell-lifecycle-abstract": "workspace:*",
+    "@danhalvorsen/specification-default": "workspace:*",
     "lit": "3.3.1"
   },
   "files": [

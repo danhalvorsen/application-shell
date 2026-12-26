@@ -1,6 +1,6 @@
 import { LitElement, css, html, type TemplateResult } from 'lit';
 import { repeat } from 'lit/directives/repeat.js';
-import type { IMountedModule } from '@som/shell-abstract';
+import type { IMountedModule } from '@danhalvorsen/shell-abstract';
 
 /** Rendering, not registration; original elements are retained by identity. */
 export class ShellView extends LitElement {

@@ -25,7 +25,7 @@ importers:
 
   packages/shell-default:
     dependencies:
-      '@som/shell-abstract':
+      '@danhalvorsen/shell-abstract':
         specifier: workspace:*
         version: link:../shell-abstract
 
@@ -33,28 +33,28 @@ importers:
 
   packages/shell-lit3:
     dependencies:
-      '@platform/specification-default':
-        specifier: workspace:*
-        version: link:../specification-default
-      '@som/shell-abstract':
+      '@danhalvorsen/shell-abstract':
         specifier: workspace:*
         version: link:../shell-abstract
-      '@som/shell-default':
+      '@danhalvorsen/shell-default':
         specifier: workspace:*
         version: link:../shell-default
-      '@som/shell-lifecycle-abstract':
+      '@danhalvorsen/shell-lifecycle-abstract':
         specifier: workspace:*
         version: link:../shell-lifecycle-abstract
-      '@som/shell-state-abstract':
+      '@danhalvorsen/shell-state-abstract':
         specifier: workspace:*
         version: link:../shell-state-abstract
+      '@danhalvorsen/specification-default':
+        specifier: workspace:*
+        version: link:../specification-default
       lit:
         specifier: 3.3.1
         version: 3.3.1
 
   packages/shell-state-abstract:
     dependencies:
-      '@som/shell-lifecycle-abstract':
+      '@danhalvorsen/shell-lifecycle-abstract':
         specifier: workspace:*
         version: link:../shell-lifecycle-abstract
 
@@ -62,7 +62,7 @@ importers:
 
   packages/specification-default:
     dependencies:
-      '@platform/specification-abstract':
+      '@danhalvorsen/specification-abstract':
         specifier: workspace:*
         version: link:../specification-abstract
 

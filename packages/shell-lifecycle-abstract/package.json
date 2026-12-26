@@ -1,5 +1,5 @@
 {
-  "name": "@som/shell-lifecycle-abstract",
+  "name": "@danhalvorsen/shell-lifecycle-abstract",
   "version": "0.1.0",
   "type": "module",
   "exports": {

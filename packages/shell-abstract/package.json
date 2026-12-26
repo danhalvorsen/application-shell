@@ -1,5 +1,5 @@
 {
-  "name": "@som/shell-abstract",
+  "name": "@danhalvorsen/shell-abstract",
   "version": "0.1.0",
   "type": "module",
   "exports": {

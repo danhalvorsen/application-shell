@@ -1,5 +1,5 @@
 {
-  "name": "@som/shell-state-abstract",
+  "name": "@danhalvorsen/shell-state-abstract",
   "version": "0.1.0",
   "type": "module",
   "exports": {
@@ -9,7 +9,7 @@
     }
   },
   "dependencies": {
-    "@som/shell-lifecycle-abstract": "workspace:*"
+    "@danhalvorsen/shell-lifecycle-abstract": "workspace:*"
   },
   "files": [
     "dist/**/*.js",

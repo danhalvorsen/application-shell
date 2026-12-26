@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from "vitest";
-import type { ISpecification } from "@platform/specification-abstract";
+import type { ISpecification } from "@danhalvorsen/specification-abstract";
 import { Specification } from "../src/index.js";
 
 const isString = Specification.refine<unknown, string>(

@@ -2,7 +2,7 @@ import type {
     ISpecification,
     ISpecificationChain,
     SpecificationResult,
-} from "@platform/specification-abstract";
+} from "@danhalvorsen/specification-abstract";
 
 type Evaluator<TIn, TOut extends TIn> =
     (candidate: TIn) => SpecificationResult<TOut>;

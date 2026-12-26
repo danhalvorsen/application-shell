@@ -1,6 +1,6 @@
 import { describe, expectTypeOf, it } from 'vitest';
-import type { IResource } from '@som/shell-lifecycle-abstract';
-import type { IStatePathReader, IStateReader, IStateStore } from '@som/shell-state-abstract';
+import type { IResource } from '@danhalvorsen/shell-lifecycle-abstract';
+import type { IStatePathReader, IStateReader, IStateStore } from '@danhalvorsen/shell-state-abstract';
 
 interface State { readonly count: number }
 

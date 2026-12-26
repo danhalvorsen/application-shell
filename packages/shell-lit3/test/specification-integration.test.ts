@@ -1,7 +1,7 @@
 // @vitest-environment jsdom
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { html } from 'lit';
-import { createElementShell, createLitShell } from '@som/shell-lit3';
+import { createElementShell, createLitShell } from '@danhalvorsen/shell-lit3';
 
 afterEach(() => document.body.replaceChildren());
 

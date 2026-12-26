@@ -1,4 +1,4 @@
-import { Specification } from '@platform/specification-default';
+import { Specification } from '@danhalvorsen/specification-default';
 
 type ElementConstructor<T extends HTMLElement> = { new(): T };
 type BrowserRealm = NonNullable<Document['defaultView']>;

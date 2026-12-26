@@ -1,6 +1,6 @@
 import { describe, expect, it, vi } from 'vitest';
-import type { IModule, IMountedModule } from '@som/shell-abstract';
-import { createDefaultShell } from '@som/shell-default';
+import type { IModule, IMountedModule } from '@danhalvorsen/shell-abstract';
+import { createDefaultShell } from '@danhalvorsen/shell-default';
 
 type Module = IModule<string, { text: string }>;
 type Mount = ReturnType<Module['create']>;

@@ -1,7 +1,7 @@
 import { describe, expect, it, vi } from 'vitest';
 import type { ReactiveControllerHost } from 'lit';
-import { StateController } from '@som/shell-lit3';
-import type { IStateReader } from '@som/shell-state-abstract';
+import { StateController } from '@danhalvorsen/shell-lit3';
+import type { IStateReader } from '@danhalvorsen/shell-state-abstract';
 
 function fixture() {
     let current = 0;

@@ -1,5 +1,5 @@
 {
-  "name": "@platform/specification-abstract",
+  "name": "@danhalvorsen/specification-abstract",
   "version": "0.1.0",
   "type": "module",
   "sideEffects": false,

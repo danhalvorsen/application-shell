@@ -1,5 +1,5 @@
 import type { ReactiveController, ReactiveControllerHost, TemplateResult } from 'lit';
-import type { IModule, IShell } from '@som/shell-abstract';
+import type { IModule, IShell } from '@danhalvorsen/shell-abstract';
 
 export interface ILitModuleContext<TContext> {
     readonly application: TContext;

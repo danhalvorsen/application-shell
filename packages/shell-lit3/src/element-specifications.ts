@@ -1,4 +1,4 @@
-import { Specification } from '@platform/specification-default';
+import { Specification } from '@danhalvorsen/specification-default';
 
 const isHtmlElement = (document: Document) =>
     Specification.refine<unknown, HTMLElement>('IsHtmlElement', (value): value is HTMLElement => {

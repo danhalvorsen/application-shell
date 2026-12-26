@@ -1,5 +1,5 @@
 {
-  "name": "som-shell-workspace",
+  "name": "application-shell",
   "version": "0.1.0",
   "private": true,
   "type": "module",
@@ -14,7 +14,7 @@
     "test": "pnpm build && pnpm typecheck && vitest run",
     "test:watch": "pnpm build && vitest",
     "check": "pnpm test",
-    "pack:all": "pnpm check && pnpm --filter \"@som/shell-*\" -r pack --pack-destination artifacts"
+    "pack:all": "pnpm check && pnpm --filter \"./packages/**\" -r pack --pack-destination artifacts"
   },
   "devDependencies": {
     "@types/node": "22.19.11",

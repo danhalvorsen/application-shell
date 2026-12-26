@@ -1,5 +1,5 @@
 import { describe, expectTypeOf, it } from 'vitest';
-import type { IModule, IModuleCollection, IMountedModule, IShell, IShellPresentation } from '@som/shell-abstract';
+import type { IModule, IModuleCollection, IMountedModule, IShell, IShellPresentation } from '@danhalvorsen/shell-abstract';
 
 interface Context { readonly locale: string }
 interface View { render(): string }

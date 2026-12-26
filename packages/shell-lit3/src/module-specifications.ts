@@ -1,4 +1,4 @@
-import { Specification } from '@platform/specification-default';
+import { Specification } from '@danhalvorsen/specification-default';
 import type { ILitModuleView } from './contracts.js';
 
 export const isNotOwned = <T extends object>(owned: WeakSet<T>) =>

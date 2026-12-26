@@ -1,7 +1,7 @@
 // @vitest-environment jsdom
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { html, type ReactiveControllerHost } from 'lit';
-import { adaptElementModule, createElementShell, createLitShell, type ILitModule, type ILitModuleView } from '@som/shell-lit3';
+import { adaptElementModule, createElementShell, createLitShell, type ILitModule, type ILitModuleView } from '@danhalvorsen/shell-lit3';
 
 type UpdatingElement = HTMLElement & { readonly updateComplete: Promise<boolean> };
 async function updated(element: HTMLElement): Promise<void> {

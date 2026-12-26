@@ -1,4 +1,4 @@
-import type { IResource } from '@som/shell-lifecycle-abstract';
+import type { IResource } from '@danhalvorsen/shell-lifecycle-abstract';
 export interface IStateReader<T> {
     read(): T;
     subscribe(listener: (state: T) => void): IResource;

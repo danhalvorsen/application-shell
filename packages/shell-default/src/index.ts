@@ -1,4 +1,4 @@
-import type { IModule, IModuleCollection, IShell, IShellPresentation, IMountedModule } from '@som/shell-abstract';
+import type { IModule, IModuleCollection, IShell, IShellPresentation, IMountedModule } from '@danhalvorsen/shell-abstract';
 
 interface RegisteredModule<TContext, TView, TMount extends object>
     extends IMountedModule<TMount> {

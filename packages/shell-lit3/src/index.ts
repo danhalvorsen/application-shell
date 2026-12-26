@@ -1,6 +1,6 @@
 import { html, type TemplateResult } from 'lit';
-import type { IModule } from '@som/shell-abstract';
-import { createDefaultShell } from '@som/shell-default';
+import type { IModule } from '@danhalvorsen/shell-abstract';
+import { createDefaultShell } from '@danhalvorsen/shell-default';
 import type { IElementShell, ILitModule, ILitModuleContext, ILitModuleView, ILitShell } from './contracts.js';
 import { LitModuleHost } from './lit-module-host.js';
 import { ShellView } from './shell-view.js';
