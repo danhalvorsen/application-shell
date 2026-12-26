@@ -15,9 +15,7 @@
     "dist/**/*.js",
     "dist/**/*.d.ts"
   ],
-  "publishConfig": {
-    "registry": "https://localhost:4873/"
-  },
+  "publishConfig": {},
   "scripts": {
     "build": "tsc -b",
     "clean": "tsc -b --clean",

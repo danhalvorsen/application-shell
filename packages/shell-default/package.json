@@ -21,7 +21,5 @@
     "dist/**/*.d.ts"
   ],
   "types": "./dist/index.d.ts",
-  "publishConfig": {
-    "registry": "https://localhost:4873/"
-  }
+  "publishConfig": {}
 }

@@ -10,9 +10,16 @@
     }
   },
   "types": "./dist/index.d.ts",
-  "files": ["dist", "src"],
-  "scripts": { "build": "tsc -b", "prepack": "pnpm run build" },
+  "files": [
+    "dist",
+    "src"
+  ],
+  "scripts": {
+    "build": "tsc -b",
+    "prepack": "pnpm run build"
+  },
   "dependencies": {
     "@danhalvorsen/specification-abstract": "workspace:*"
-  }
+  },
+  "publishConfig": {}
 }

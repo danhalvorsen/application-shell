@@ -13,13 +13,10 @@
     "clean": "tsc -b --clean",
     "prepack": "tsc -b"
   },
-  "dependencies": {},
   "files": [
     "dist/**/*.js",
     "dist/**/*.d.ts"
   ],
   "types": "./dist/index.d.ts",
-  "publishConfig": {
-    "registry": "https://localhost:4873/"
-  }
+  "publishConfig": {}
 }
